@@ -10,45 +10,50 @@
 <title>AI Is Already Making Decisions About Disabled People. They're Not in the Room. | Blog | Vijay Vasudevan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../blog.css">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SJX97K22GY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SJX97K22GY');
+</script>
 </head>
 <body>
 
 <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<nav class="site-nav" role="navigation" aria-label="Main">
-  <div class="nav-inner">
-    <a href="/" class="nav-brand nav-brand--logo" aria-label="Vijay Vasudevan — Home">
-      <img src="/vv-logo-white.svg" alt="" class="nav-brand-logo" width="52" height="30">
-      <span class="nav-brand-text">
-        <span class="nav-brand-name">Vijay Vasudevan</span>
-        <span class="nav-brand-sub">Public Health &amp; Data Science</span>
-      </span>
+<header class="site-header">
+  <div class="wrap site-header-inner">
+    <a href="/" class="brand">
+      <span class="brand-name">Vijay Vasudevan</span>
+      <span class="brand-sub">Ph.D., M.P.H. · Public health &amp; disability data</span>
     </a>
-    <button class="nav-toggle" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-menu">
+      <svg class="icon-open" aria-hidden="true" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg>
+      <svg class="icon-close" aria-hidden="true" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11"/></svg>
+      <span class="menu-label">Menu</span>
     </button>
-    <div class="nav-menu">
-      <a href="/">Home</a>
+    <nav id="site-menu" class="site-nav" aria-label="Main">
       <a href="../about.html">About</a>
       <a href="../research.html">Research</a>
-      <a href="../blog.html" class="active">Blog</a>
+      <a href="../blog.html" aria-current="page">Field Notes</a>
+      <a href="../videos.html">Who Counts</a>
       <a href="../speaking.html">Speaking</a>
-      <a href="../videos.html">Videos</a>
-      <a href="../grants.html">Grants</a>
-      <a href="../leadership.html">Leadership</a>
-      <a href="../contact.html" class="nav-cta-link">Get in Touch →</a>
-    </div>
+      <a href="../contact.html" class="nav-cta">Start a conversation</a>
+    </nav>
   </div>
-</nav>
+</header>
 
 <main id="main-content">
 
 <!-- POST HEADER -->
 <header class="post-header">
   <div class="container">
+    <a href="../blog.html" class="post-back">&larr; All Field Notes</a>
     <div class="post-meta-top">
       <span class="post-tag">Technology</span>
       <span class="post-meta-date">April 23, 2026</span>
@@ -138,9 +143,6 @@
   </div>
 </div>
 
-</main>
-
-<!-- CTA -->
 <section class="cta-banner">
   <div class="container fade-in">
     <h2>Want to Continue This Conversation?</h2>
@@ -149,25 +151,30 @@
   </div>
 </section>
 
-<!-- FOOTER -->
+</main>
+
 <footer class="site-footer">
-  <div class="container">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <img src="/vv-logo-white.svg" alt="" class="footer-logo" width="42" height="24" loading="lazy">
-        <span class="footer-copy">&copy; 2026 Vijay Vasudevan, Ph.D., M.P.H.</span>
-      </div>
-      <div class="footer-links">
+  <div class="wrap">
+    <div class="footer-top">
+      <nav class="footer-links" aria-label="Footer">
         <a href="../about.html">About</a>
         <a href="../research.html">Research</a>
-        <a href="../blog.html">Blog</a>
+        <a href="../blog.html">Field Notes</a>
+        <a href="../videos.html">Who Counts</a>
         <a href="../speaking.html">Speaking</a>
-        <a href="../videos.html">Videos</a>
         <a href="../grants.html">Grants</a>
         <a href="../leadership.html">Leadership</a>
         <a href="../contact.html">Contact</a>
-        <a href="https://www.linkedin.com/in/vijay-vasudevan-phd/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+      <div class="footer-links" role="group" aria-label="Elsewhere">
+        <a href="https://www.linkedin.com/in/vijay-vasudevan-phd/" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://bsky.app/profile/vijayvasudevan.bsky.social" target="_blank" rel="noopener">Bluesky<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://www.youtube.com/@Dr.VijayVasudevan" target="_blank" rel="noopener">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a>
       </div>
+    </div>
+    <div class="footer-bottom">
+      <p><strong>Colophon.</strong> Text and colours meet WCAG AA contrast. Each Field Note lists its sources. Set in Newsreader and DM Sans.</p>
+      <p>&copy; 2026 Vijay Vasudevan, Ph.D., M.P.H.</p>
     </div>
   </div>
 </footer>
