@@ -202,7 +202,9 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible,
 .site-nav .nav-cta[aria-current="page"] { text-decoration: none; }
 
 @media (max-width: 860px) {
-  .js .menu-btn { display: inline-flex; }
+  /* Keep the Menu button beside the name on phones; the subtitle wraps instead */
+  .js .brand { flex: 1 1 0; min-width: 0; }
+  .js .menu-btn { display: inline-flex; flex-shrink: 0; }
   .js .site-nav {
     display: none;
     width: 100%;
