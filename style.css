@@ -153,7 +153,7 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible,
   font-weight: 400;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: var(--text-primary);
   white-space: nowrap;
   margin-left: 4px;
 }
