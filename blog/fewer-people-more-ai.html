@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fewer people, more AI: what’s happening to disabled students’ civil rights complaints | Field Notes | Vijay Vasudevan</title>
+<meta name="description" content="The $107 million headline is about AI, but most of that money buys contract lawyers. The bigger story is an Office for Civil Rights that lost more than half its lawyers, in a system where disability complaints are the largest share of the work.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../blog.css">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SJX97K22GY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SJX97K22GY');
+</script>
+<!-- Figures for this note (drawn in HTML so they reflow on phones) -->
+<style>
+  .post-body strong { font-weight: 600; }
+  .fig {
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.45;
+    color: var(--text-body);
+    border-top: 2px solid var(--navy);
+    border-bottom: 1px solid var(--rule);
+    padding: 14px 0 16px;
+    margin: 2.4em 0;
+  }
+  .fig-title {
+    font-family: var(--font-display);
+    font-size: 21px;
+    line-height: 1.3;
+    font-weight: 500;
+    color: var(--navy);
+    margin: 0 0 4px !important;
+  }
+  .fig-sub { margin: 0 0 14px !important; font-size: 14px; color: var(--text-muted); }
+  .post-body .fig figcaption { font-size: 13px; margin-top: 14px; }
+  .fig p { margin: 0; }
+
+  /* Legend */
+  .fig-legend { display: flex; flex-wrap: wrap; gap: 6px 20px; list-style: none; padding: 0 !important; margin: 0 0 14px !important; font-size: 14px; }
+  .fig-legend li { display: flex; align-items: center; gap: 8px; margin: 0; }
+  .sw { display: inline-block; width: 14px; height: 14px; border-radius: 2px; flex-shrink: 0; }
+  .sw--before, .bar--before { background: var(--rule); }
+  .sw--after, .bar--after { background: var(--teal); }
+
+  /* 1. Timeline */
+  .fig-timeline { list-style: none; padding: 0 !important; margin: 0 !important; }
+  .fig-timeline > li {
+    display: grid;
+    grid-template-columns: 7.5em 1fr;
+    gap: 4px 18px;
+    padding: 12px 0;
+    margin: 0;
+    border-top: 1px solid var(--border-lighter);
+  }
+  .fig-timeline > li:first-child { border-top: 0; }
+  .fig-when { font-weight: 600; color: var(--gold); }
+  .fig-what strong { display: block; color: var(--text-primary); margin-bottom: 2px; }
+  .fig-what span { display: block; }
+  .fig-timeline .is-key { background: var(--teal-pale); border-top-color: var(--teal); padding-left: 12px; padding-right: 12px; }
+  .fig-timeline .is-key .fig-when { color: var(--teal-deep); }
+  @media (max-width: 560px) {
+    .fig-timeline > li { grid-template-columns: 1fr; }
+  }
+
+  /* 2. Paired column bars */
+  .fig-pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .fig-pair-head { font-weight: 600; color: var(--text-primary); }
+  .fig-pair-note { font-size: 14px; color: var(--text-muted); margin-bottom: 10px !important; }
+  .fig-cols { display: flex; align-items: flex-end; gap: 14px; height: 170px; border-bottom: 1px solid var(--rule); }
+  .fig-col { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; }
+  .fig-col-val { font-weight: 600; color: var(--text-primary); font-size: 17px; margin-bottom: 4px; }
+  .fig-col-bar { width: 100%; max-width: 90px; border-radius: 2px 2px 0 0; }
+  .fig-col-labels { display: flex; gap: 14px; margin-top: 6px; font-size: 13px; color: var(--text-muted); text-align: center; }
+  .fig-col-labels span { flex: 1; }
+  @media (max-width: 480px) {
+    .fig-pairs { grid-template-columns: 1fr; gap: 28px; }
+  }
+
+  /* 3. Flow */
+  .fig-flow { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: start; gap: 8px; }
+  .fig-box { border: 1px solid var(--rule); border-radius: 2px; padding: 10px 12px; background: var(--white); }
+  .fig-box strong { display: block; color: var(--text-primary); margin-bottom: 2px; }
+  .fig-box span { display: block; }
+  .fig-box--key { border: 2px solid var(--teal); background: var(--teal-pale); }
+  .fig-arrow { color: var(--text-muted); align-self: center; font-size: 18px; }
+  .fig-arrow--down { display: none; }
+  .fig-arrow--right { display: inline; }
+  .fig-outcomes-label { margin: 14px 0 8px !important; font-size: 14px; color: var(--text-muted); }
+  .fig-outcomes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; list-style: none; padding: 0 !important; margin: 0 !important; }
+  .fig-outcomes li { margin: 0; }
+  .fig-unknown { border: 1px dashed var(--navy-light); border-radius: 2px; padding: 12px 14px; margin-top: 16px; background: var(--cream-mid); }
+  .fig-unknown strong { display: block; color: var(--text-primary); margin-bottom: 4px; }
+  .fig-unknown ul { list-style: disc; margin: 0 !important; padding-left: 1.2em !important; }
+  .fig-unknown li { margin: 0 0 2px; }
+  @media (max-width: 640px) {
+    .fig-flow { grid-template-columns: 1fr; }
+    .fig-arrow--right { display: none; }
+    .fig-arrow { text-align: center; }
+    .fig-arrow--down { display: inline; }
+    .fig-outcomes { grid-template-columns: 1fr; }
+  }
+
+  /* 4 & 5. Horizontal bars */
+  .fig-hbars { list-style: none; padding: 0 !important; margin: 0 !important; }
+  .fig-hbars > li { margin: 0 0 14px; }
+  .fig-hbar-label { font-weight: 600; color: var(--text-primary); margin-bottom: 4px !important; }
+  .fig-track { display: flex; align-items: center; gap: 8px; margin: 3px 0; }
+  .fig-stack { display: flex; height: 26px; }
+  .fig-stack span, .fig-bar { display: block; height: 22px; border-radius: 1px; }
+  .fig-stack span { height: 26px; }
+  .fig-bar-val { font-size: 14px; white-space: nowrap; }
+  .fig-bar-val b { color: var(--text-primary); font-weight: 600; }
+  .fig-hbar-detail { font-size: 14px; color: var(--text-muted); margin-top: 4px !important; }
+  .fig-hbars--grouped .fig-hbar-label { font-weight: 500; }
+</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap site-header-inner">
+    <a href="/" class="brand">
+      <span class="brand-name">Vijay Vasudevan</span>
+      <span class="brand-sub">Ph.D., M.P.H. · Public health &amp; disability data</span>
+    </a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-menu">
+      <svg class="icon-open" aria-hidden="true" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg>
+      <svg class="icon-close" aria-hidden="true" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11"/></svg>
+      <span class="menu-label">Menu</span>
+    </button>
+    <nav id="site-menu" class="site-nav" aria-label="Main">
+      <a href="../about.html">About</a>
+      <a href="../research.html">Research</a>
+      <a href="../blog.html" aria-current="page">Field Notes</a>
+      <a href="../videos.html">Who Counts</a>
+      <a href="../speaking.html">Speaking</a>
+      <a href="../contact.html" class="nav-cta">Start a conversation</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+
+<header class="post-header">
+  <div class="container">
+    <a href="../blog.html" class="post-back">&larr; All Field Notes</a>
+    <div class="post-meta-top">
+      <span class="post-tag">Who Counts · Field Note · Commentary</span>
+      <span class="post-meta-date">December 19, 2026</span>
+    </div>
+    <h1>Fewer people, more AI: what’s happening to disabled students’ civil rights complaints</h1>
+    <div class="post-meta-bottom">
+      <p class="post-responding"><strong>Responding to:</strong> Villeneuve, M., The Hechinger Report and NPR, December 11, 2026</p>
+      <div class="post-author">
+        <span class="post-author-name">Vijay Vasudevan, Ph.D., M.P.H.</span>
+        <span>· 7 min read</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<article class="post-body fade-in">
+
+  <p>The headline making the rounds is “$107 million for AI to screen civil rights complaints.” That figure is real. It is the combined value of two contracts the Education Department’s Office for Civil Rights (OCR) awarded this year, according to federal records reviewed by The Hechinger Report and NPR.</p>
+
+  <p>But almost all of that money is not for AI. About $102.5 million is a five-year contract for Kaiva Tech to build a team of contract lawyers. The AI piece is a one-year, $5 million no-bid contract with Kaizen Laboratories. The bigger story is what both contracts are filling in for: an office that lost more than half its lawyers, in a system where disability complaints have long been the largest share of the work.</p>
+
+  <h2>What did the reporting find?</h2>
+  <p>OCR is outsourcing complaint review because it no longer has the staff to do it. Taken together, the four pieces describe one sequence.</p>
+
+  <!-- Figure 1: timeline -->
+  <figure class="fig" aria-labelledby="fig1-title">
+    <p class="fig-title" id="fig1-title">The cuts came first; the AI and contract-lawyer deals came 16 months later</p>
+    <ol class="fig-timeline">
+      <li>
+        <p class="fig-when">Mar 2025</p>
+        <p class="fig-what"><strong>Layoffs and office closures</strong>
+          <span>About 1,300 of ~4,000 department staff laid off; 7 of 12 regional OCR offices closed</span>
+          <span>About 6,000 of ~12,000 complaints under investigation involved disabled students</span></p>
+      </li>
+      <li>
+        <p class="fig-when">2025–26</p>
+        <p class="fig-what"><strong>Slowdown</strong>
+          <span>Layoffs later reversed, yet OCR had 291 employees by October 2026</span>
+          <span>Nearly 17,000 cases closed by mid-2026, almost always by dismissal</span></p>
+      </li>
+      <li>
+        <p class="fig-when">Jun 2026</p>
+        <p class="fig-what"><strong>Work moves to Justice and HHS</strong>
+          <span>Much of OCR’s work shifts to the Justice Department’s Civil Rights Division</span>
+          <span>Much of special education administration shifts to Health and Human Services</span></p>
+      </li>
+      <li class="is-key">
+        <p class="fig-when">Jul–Aug 2026</p>
+        <p class="fig-what"><strong>Contracts awarded ($107M)</strong>
+          <span>Kaiva Tech: up to $102.5M over 5 years to build a team of contract lawyers</span>
+          <span>Kaizen Laboratories: $5M, 1 year, no-bid, for AI triage; not launched as of mid-Oct</span></p>
+      </li>
+    </ol>
+    <figcaption>Source: ProPublica (Mar 2025, Oct 2026); NPR (Jun 2026); Hechinger Report/NPR (Dec 2026)</figcaption>
+  </figure>
+
+  <!-- Figure 2: lawyers and investigations -->
+  <figure class="fig" aria-labelledby="fig2-title">
+    <p class="fig-title" id="fig2-title">Fewer than half the lawyers, about a third of the investigations</p>
+    <div class="fig-pairs">
+      <div>
+        <p class="fig-pair-head">OCR lawyers</p>
+        <p class="fig-pair-note">44% of the earlier level</p>
+        <div class="fig-cols">
+          <div class="fig-col"><span class="fig-col-val">460</span><span class="fig-col-bar bar--before" style="height:85%" aria-hidden="true"></span></div>
+          <div class="fig-col"><span class="fig-col-val">203</span><span class="fig-col-bar bar--after" style="height:37.5%" aria-hidden="true"></span></div>
+        </div>
+        <p class="fig-col-labels"><span>End of 2024</span><span>Oct 2026</span></p>
+      </div>
+      <div>
+        <p class="fig-pair-head">New investigations per month</p>
+        <p class="fig-pair-note">32% of the earlier level</p>
+        <div class="fig-cols">
+          <div class="fig-col"><span class="fig-col-val">310</span><span class="fig-col-bar bar--before" style="height:85%" aria-hidden="true"></span></div>
+          <div class="fig-col"><span class="fig-col-val">100</span><span class="fig-col-bar bar--after" style="height:27.4%" aria-hidden="true"></span></div>
+        </div>
+        <p class="fig-col-labels"><span>2024 average</span><span>Jan 2025 to Jul 2026</span></p>
+      </div>
+    </div>
+    <figcaption>Percentages are my calculation. About 100 a month is ProPublica’s approximate figure.<br>Source: Lawyers: Hechinger Report analysis of federal workforce data. Investigations: ProPublica records analysis</figcaption>
+  </figure>
+
+  <p>The department says AI will “streamline” complaint management and that “all OCR complaints are evaluated and resolved by ED employees.” It attributes the backlog to the 19,000 cases it says it inherited.</p>
+
+  <h2>Do the methods hold up?</h2>
+  <p>We can’t judge the AI yet, because the public record doesn’t describe how it works. Be fair to the department: triage tools are not new, and a backlog this size does need some way to sort urgent cases from routine ones. The question is what this particular tool is built to do and who checks it.</p>
+
+  <!-- Figure 3: where AI sits -->
+  <figure class="fig" aria-labelledby="fig3-title">
+    <p class="fig-title" id="fig3-title">Where AI sits: between the family’s complaint and a human decision</p>
+    <div class="fig-flow">
+      <div class="fig-box"><strong>Complaint filed</strong><span>Often by a parent, not a lawyer</span></div>
+      <span class="fig-arrow" aria-hidden="true"><span class="fig-arrow--right">&rarr;</span><span class="fig-arrow--down">&darr;</span></span>
+      <div class="fig-box fig-box--key"><strong>AI triage (Kaizen, $5M)</strong>
+        <span>Assigns a category</span>
+        <span>Scores urgency and completeness</span>
+        <span>Recommends a next step</span>
+        <span>Target: 90% categorized correctly</span></div>
+      <span class="fig-arrow" aria-hidden="true"><span class="fig-arrow--right">&rarr;</span><span class="fig-arrow--down">&darr;</span></span>
+      <div class="fig-box"><strong>OCR employee decides</strong><span>Contract lawyers (Kaiva) draft memos and dismissal letters</span></div>
+    </div>
+    <p class="fig-outcomes-label">The employee’s decision leads to one of three outcomes:</p>
+    <ul class="fig-outcomes">
+      <li class="fig-box"><strong>Open an investigation</strong><span>About 100 a month since 2025</span></li>
+      <li class="fig-box"><strong>Ask for more information</strong><span>Filer has 14 days to reply</span></li>
+      <li class="fig-box"><strong>Dismiss</strong><span>Most closures since 2025</span></li>
+    </ul>
+    <div class="fig-unknown">
+      <strong>Not in the public record: how the AI step works</strong>
+      <ul>
+        <li>The scoring criteria, including how it judges whether a complaint looks legitimate</li>
+        <li>Who checks that complaints land in the right category</li>
+        <li>What “human-in-the-loop” review involves (Kaizen declined to say)</li>
+        <li>Whether it was tested on disability complaints</li>
+      </ul>
+    </div>
+    <figcaption>Source: Complaint review as described in federal procurement paperwork, per The Hechinger Report and NPR, Dec 2026</figcaption>
+  </figure>
+
+  <p>The department’s justification for the no-bid contract said manual processing was too slow and that only Kaizen could deliver within 90 days. Two details matter most to me. First, “completeness” is a score, and incomplete complaints are where dismissals start. Under OCR’s own manual, a complaint missing information gets 14 calendar days for the filer to respond before it can be dismissed. Second, a 90% accuracy target sounds high until you apply it to volume. ProPublica counts about 24,000 new complaints logged through May 2026. If the target were met exactly, roughly 2,400 of those would be miscategorized (my calculation, assuming every complaint went through the tool).</p>
+
+  <p>Kristin Woelfel of the Center for Democracy and Technology made a related point: an AI triage system will sort complaints by whatever priorities the department sets. A tool is only as neutral as the categories it is given.</p>
+
+  <h2>What does it mean in practice?</h2>
+  <p><strong>Disability cases are most of the docket, so they absorb most of the slowdown.</strong> A Senate HELP Committee minority staff report (April 2026) counted 5,794 pending disability cases out of 11,985, about 48% (my calculation). Any change to intake, human or automated, lands hardest on this group.</p>
+
+  <!-- Figure 4: resolution agreements -->
+  <figure class="fig" aria-labelledby="fig4-title">
+    <p class="fig-title" id="fig4-title">Disability cases were 74% of 2025 resolution agreements, and fell by 79%</p>
+    <p class="fig-sub">Resolution agreements reached by the Office for Civil Rights</p>
+    <ul class="fig-legend">
+      <li><span class="sw sw--after" aria-hidden="true"></span>Disability cases</li>
+      <li><span class="sw sw--before" aria-hidden="true"></span>All other cases</li>
+    </ul>
+    <ul class="fig-hbars">
+      <li>
+        <p class="fig-hbar-label">2024</p>
+        <div class="fig-stack" aria-hidden="true"><span class="bar--after" style="width:76.9%"></span><span class="bar--before" style="width:23.1%"></span></div>
+        <p class="fig-hbar-detail"><b>390</b> disability + 117 other = 507 total</p>
+      </li>
+      <li>
+        <p class="fig-hbar-label">2025</p>
+        <div class="fig-stack" aria-hidden="true"><span class="bar--after" style="width:16.4%"></span><span class="bar--before" style="width:5.7%"></span></div>
+        <p class="fig-hbar-detail"><b>83</b> disability + 29 other = 112 total</p>
+      </li>
+    </ul>
+    <figcaption>Source: Senate HELP Committee minority staff report, April 2026. Percentages are my calculation.</figcaption>
+  </figure>
+
+  <p>The drop runs through every type of disability case.</p>
+
+  <!-- Figure 5: by type -->
+  <figure class="fig" aria-labelledby="fig5-title">
+    <p class="fig-title" id="fig5-title">Every disability category fell in 2025; restraint and seclusion fell to zero</p>
+    <p class="fig-sub">Resolution agreements in disability cases, by type</p>
+    <ul class="fig-legend">
+      <li><span class="sw sw--before" aria-hidden="true"></span>2024</li>
+      <li><span class="sw sw--after" aria-hidden="true"></span>2025</li>
+    </ul>
+    <ul class="fig-hbars fig-hbars--grouped">
+      <li>
+        <p class="fig-hbar-label">FAPE (appropriate education)</p>
+        <div class="fig-track"><span class="fig-bar bar--before" style="width:80%" aria-hidden="true"></span><span class="fig-bar-val">2024: 137</span></div>
+        <div class="fig-track"><span class="fig-bar bar--after" style="width:23.4%" aria-hidden="true"></span><span class="fig-bar-val"><b>2025: 40</b></span></div>
+      </li>
+      <li>
+        <p class="fig-hbar-label">Accessibility</p>
+        <div class="fig-track"><span class="fig-bar bar--before" style="width:19.3%" aria-hidden="true"></span><span class="fig-bar-val">2024: 33</span></div>
+        <div class="fig-track"><span class="fig-bar bar--after" style="width:12.8%" aria-hidden="true"></span><span class="fig-bar-val"><b>2025: 22</b></span></div>
+      </li>
+      <li>
+        <p class="fig-hbar-label">Academic adjustments</p>
+        <div class="fig-track"><span class="fig-bar bar--before" style="width:14%" aria-hidden="true"></span><span class="fig-bar-val">2024: 24</span></div>
+        <div class="fig-track"><span class="fig-bar bar--after" style="width:1.2%" aria-hidden="true"></span><span class="fig-bar-val"><b>2025: 2</b></span></div>
+      </li>
+      <li>
+        <p class="fig-hbar-label">Disability harassment</p>
+        <div class="fig-track"><span class="fig-bar bar--before" style="width:8.2%" aria-hidden="true"></span><span class="fig-bar-val">2024: 14</span></div>
+        <div class="fig-track"><span class="fig-bar bar--after" style="width:0.6%;min-width:2px" aria-hidden="true"></span><span class="fig-bar-val"><b>2025: 1</b></span></div>
+      </li>
+      <li>
+        <p class="fig-hbar-label">Restraint and/or seclusion</p>
+        <div class="fig-track"><span class="fig-bar bar--before" style="width:3.5%" aria-hidden="true"></span><span class="fig-bar-val">2024: 6</span></div>
+        <div class="fig-track"><span class="fig-bar-val"><b>2025: 0</b></span></div>
+      </li>
+    </ul>
+    <figcaption>Source: Senate HELP Committee minority staff report, April 28, 2026, Table 3. One agreement can count under more than one type. 2025 counts agreements from January 20 on.</figcaption>
+  </figure>
+
+  <p><strong>Complaints about autistic students are often the hardest to score on paper.</strong> The Hechinger/NPR story opens with Jenniffer Gomez-Cruz, a Connecticut mother whose autistic son was restrained and isolated at school. She filed in March; OCR dismissed the complaint by August, saying her state agency had already handled it. That dismissal predates the AI tool, but it shows the kind of case at stake: a pattern of events, a parent who isn’t a lawyer, and a fact (“the state already addressed it”) that can close a file. Her issue is also where the drop is starkest: of 172 restraint and seclusion cases pending in January 2025, none ended in a resolution agreement that year. Shiwali Patel, a former OCR attorney, noted that parents often don’t use the “exact terms,” and that experienced staff used to call them back to ask. My reading: the follow-up call is the step a completeness score is most likely to replace.</p>
+
+  <p><strong>The real gap is human capacity, and AI doesn’t add any.</strong> The department says employees make every final decision. With 203 lawyers, those decisions will lean on whatever the triage layer recommends. A recommendation that a complaint is low urgency or incomplete becomes, in practice, a decision about which families get a call.</p>
+
+  <h2>Who was counted, or left out?</h2>
+  <p>The public can no longer count much of this directly. OCR discontinued its public list of open investigations; ProPublica rebuilt one only through a records lawsuit. The department did not give reporters a current backlog figure, and none of the reporting shows the disability share of complaints the AI has been asked to sort.</p>
+
+  <p>Three groups are most at risk of falling out of the count:</p>
+  <ul>
+    <li><strong>Families who write in their own words.</strong> OCR’s manual requires help for people with limited English or communication abilities. That includes many disabled parents and disabled students filing for themselves. Nothing in the reported contract says how the AI handles them.</li>
+    <li><strong>Families far from an office.</strong> After the closures, five regional offices remain. A senior OCR attorney noted that California has none.</li>
+    <li><strong>Families who stop filing.</strong> A dismissal or a long silence teaches people the system won’t help. They never show up in a backlog number.</li>
+  </ul>
+
+  <p>My reading: this traces back to early 2025, when the administration moved fast to shrink federal agencies, the push many people know as DOGE. The reporting cited here doesn’t document DOGE’s role in the civil rights office cuts, so treat that link as my view, not a finding.</p>
+
+  <p><strong>A complaint is a family asking to be counted. The question is no longer only who reads it, but whether anyone calls back.</strong></p>
+
+  <section class="post-actions" aria-labelledby="todo">
+    <h2 id="todo">What to do with this</h2>
+    <ul>
+      <li><strong>Help families write complaints that survive triage.</strong> Name the law (Section 504 or ADA Title II), list dates, describe the pattern, and attach records. A complaint scored as “incomplete” is one step from dismissal.</li>
+      <li><strong>Watch the 14-day window.</strong> If OCR asks for more information, the filer has 14 calendar days to respond. Clinicians and advocates can help families calendar it.</li>
+      <li><strong>Keep the state route open.</strong> OCR dismissed Gomez-Cruz’s complaint because a state agency had acted. Know your state’s complaint and due process options, and how they interact with a federal filing.</li>
+      <li><strong>Ask for the documentation.</strong> Agencies and advocacy groups can request the contract’s accuracy testing, the scoring criteria, and how human review works, through Congress or public records requests.</li>
+      <li><strong>Track your own cases.</strong> With no public investigations list, organizations that log filings, dismissals and outcomes for the families they serve hold some of the only disability-specific data left.</li>
+    </ul>
+  </section>
+
+  <!-- Consulting call to action -->
+  <div class="post-cta">
+    <p>Does your data count the people this note is about? I can help you find out.</p>
+    <a href="../contact.html" class="btn btn--light">Start a conversation</a>
+  </div>
+
+  <section class="post-sources" aria-labelledby="sources">
+    <h2 id="sources">Sources</h2>
+    <ol>
+      <li>Villeneuve, M. <a href="https://www.kpbs.org/news/education/2026/12/11/trump-administration-turns-to-ai-to-screen-civil-rights-complaints">Trump administration turns to AI to screen civil rights complaints</a>. The Hechinger Report and NPR, December 11, 2026. Also at <a href="https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence">NPR</a>.</li>
+      <li>Smith Richards, J., and Cohen, J. S. <a href="https://www.propublica.org/article/civil-rights-office-education-department-investigations">Sexual Assaults on Campus No Longer Scrutinized as Closely Under Trump’s Education Department</a>. ProPublica, October 22, 2026.</li>
+      <li>Turner, C. <a href="https://www.npr.org/2026/06/16/nx-s1-5717030/special-ed-civil-rights-education-department">Trump further guts Education Dept. by shifting oversight of special ed, civil rights</a>. NPR, June 16, 2026.</li>
+      <li>Cohen, J. S., and Smith Richards, J. <a href="https://www.propublica.org/article/education-department-civil-rights-division-eroded-by-massive-layoffs">Massive Layoffs at the Department of Education Erode Its Civil Rights Division</a>. ProPublica, March 12, 2025.</li>
+      <li>U.S. Senate HELP Committee, Minority Staff. <a href="https://www.sanders.senate.gov/wp-content/uploads/04.24.26-Justice-Denied-How-Trumps-Office-for-Civil-Rights-Reached-a-12-Year-Low-in-Protecting-Students-from-Discrimination_FINAL.pdf">Justice Denied: How Trump’s Office for Civil Rights Reached a 12-Year Low in Protecting Students from Discrimination</a>. April 28, 2026.</li>
+    </ol>
+  </section>
+
+  <!-- "My calculation" note -->
+  <p class="post-calc">Figures marked “my calculation” and interpretations marked “my reading” are mine, built from the published reporting, not claims made by the reporters or the department. Views here are my own and don’t represent my employer.</p>
+
+</article>
+
+<div class="post-footer fade-in">
+  <div class="post-footer-tags">
+    <span class="post-footer-tag">Civil rights</span>
+    <span class="post-footer-tag">Special education</span>
+    <span class="post-footer-tag">AI</span>
+  </div>
+  <div class="post-nav">
+    <a href="../blog.html">&larr; Back to all Field Notes</a>
+  </div>
+</div>
+
+<section class="cta-banner">
+  <div class="container">
+    <h2>Want to discuss this further?</h2>
+    <p>I welcome collaboration on autism research, data science, and program evaluation.</p>
+    <a href="../contact.html" class="btn btn-primary">Start a conversation</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="../about.html">About</a>
+        <a href="../research.html">Research</a>
+        <a href="../blog.html">Field Notes</a>
+        <a href="../videos.html">Who Counts</a>
+        <a href="../speaking.html">Speaking</a>
+        <a href="../grants.html">Grants</a>
+        <a href="../leadership.html">Leadership</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+      <div class="footer-links" role="group" aria-label="Elsewhere">
+        <a href="https://www.linkedin.com/in/vijay-vasudevan-phd/" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://bsky.app/profile/vijayvasudevan.bsky.social" target="_blank" rel="noopener">Bluesky<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://www.youtube.com/@Dr.VijayVasudevan" target="_blank" rel="noopener">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p><strong>Colophon.</strong> Text and colours meet WCAG AA contrast. Each Field Note lists its sources. Set in Newsreader and DM Sans.</p>
+      <p>&copy; 2026 Vijay Vasudevan, Ph.D., M.P.H.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../main.js"></script>
+</body>
+</html>
