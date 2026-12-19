@@ -147,6 +147,16 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible,
   font-weight: 600;
   line-height: 1.1;
 }
+.brand-degrees {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+  margin-left: 4px;
+}
 .brand-sub {
   font-size: 12px;
   letter-spacing: 0.12em;
@@ -205,6 +215,16 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible,
   /* Keep the Menu button beside the name on phones; the subtitle wraps instead */
   .js .brand { flex: 1 1 0; min-width: 0; }
   .js .menu-btn { display: inline-flex; flex-shrink: 0; }
+}
+@media (max-width: 480px) {
+  /* Phones: slightly smaller header text so name + degrees share a line */
+  .site-header-inner { column-gap: 12px; }
+  .brand-name { font-size: 22px; }
+  .brand-degrees, .brand-sub { font-size: 11px; letter-spacing: 0.08em; }
+  .brand-degrees { margin-left: 2px; }
+  .menu-btn { padding: 0 12px; }
+}
+@media (max-width: 860px) {
   .js .site-nav {
     display: none;
     width: 100%;
