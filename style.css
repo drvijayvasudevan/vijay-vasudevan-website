@@ -148,7 +148,7 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible,
   line-height: 1.1;
 }
 .brand-degrees {
-  font-family: var(--font-body);
+  font-family: var(--font-display);
   font-size: 14px;
   font-weight: 400;
   letter-spacing: 0.04em;
@@ -157,9 +157,9 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible,
   margin-left: 4px;
 }
 .brand-sub {
-  font-size: 12px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-family: var(--font-display);
+  font-size: 15px;
+  letter-spacing: 0.01em;
   color: var(--text-muted);
 }
 .menu-btn {
@@ -219,7 +219,7 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible,
   /* Phones: slightly smaller header text so name + degrees share a line */
   .site-header-inner { column-gap: 12px; }
   .brand-name { font-size: 22px; }
-  .brand-sub { font-size: 11px; letter-spacing: 0.08em; }
+  .brand-sub { font-size: 14px; }
   .brand-degrees { margin-left: 2px; }
   .menu-btn { padding: 0 12px; }
 }
