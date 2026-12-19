@@ -18,41 +18,20 @@
 <title>Locked Out of the Ballot Box: How Voting Restrictions Threaten Florida's Disabled Adults | Blog | Vijay Vasudevan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../blog.css">
 
 <!-- Post-specific extras (stat boxes, date grid, accom cards, hotline) -->
 <style>
-  /* ── Dark header overrides ── */
-  :root {
-    --header-bg:  #0f2336;
-    --teal:       #2a9d8f;
-    --cream:      #faf7f4;
-  }
-  body { background: var(--cream); }
-  .site-nav { background: var(--header-bg) !important; border-bottom: 1px solid rgba(255,255,255,0.08) !important; }
-  .nav-brand-name { color: #fff !important; }
-  .nav-brand-sub { color: var(--teal) !important; font-size: .68rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
-  .nav-menu a { color: rgba(255,255,255,0.65) !important; }
-  .nav-menu a:hover { color: #fff !important; background: rgba(255,255,255,0.08) !important; }
-  .nav-menu a.active { color: #fff !important; }
-  .nav-cta-link { background: var(--teal) !important; color: #fff !important; }
-  .post-header { background: var(--header-bg); border-bottom: none; }
-  .post-tag { background: var(--teal) !important; color: #fff !important; font-weight: 700 !important; }
-  .post-meta-date { color: #a8c0d0 !important; }
-  .post-header h1 { color: #fff !important; }
-  .post-meta-bottom { color: #a8c0d0 !important; }
-  .post-author-name { color: #fff !important; }
-  .post-author-avatar { background: var(--teal) !important; }
 
   /* ── Stat row ── */
   .stat-row {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 1px;
-    background: var(--border, #e5e7eb);
-    border: 1px solid var(--border, #e5e7eb);
+    background: var(--border, #c9c0b2);
+    border: 1px solid var(--border, #c9c0b2);
     border-radius: 8px;
     overflow: hidden;
     margin: 2rem 0;
@@ -66,13 +45,13 @@
     font-family: 'Newsreader', Georgia, serif;
     font-size: 2rem;
     font-weight: 700;
-    color: #1e3a5f;
+    color: #0c1d2f;
     line-height: 1;
     margin-bottom: 0.35rem;
   }
   .stat-label {
     font-size: 0.73rem;
-    color: #6b7280;
+    color: #5c6372;
     line-height: 1.45;
   }
 
@@ -83,16 +62,16 @@
     font-weight: 700;
     letter-spacing: 1.2px;
     text-transform: uppercase;
-    color: #2563eb;
+    color: #1c6e64;
     margin-top: 2.2rem;
     margin-bottom: 0.5rem;
   }
 
   /* ── FL info box ── */
   .fl-box {
-    background: #eff6ff;
-    border: 1px solid #bfdbfe;
-    border-left: 4px solid #2563eb;
+    background: #f1ece4;
+    border: 1px solid #c9c0b2;
+    border-top: 2px solid #0c1d2f;
     border-radius: 8px;
     padding: 1.75rem 1.75rem 1.25rem;
     margin: 2.5rem 0;
@@ -103,7 +82,7 @@
     font-weight: 700;
     letter-spacing: 1.2px;
     text-transform: uppercase;
-    color: #2563eb;
+    color: #1c6e64;
     margin-bottom: 0.3rem;
   }
   .fl-box h2 {
@@ -121,7 +100,7 @@
     font-weight: 700;
     letter-spacing: 1.2px;
     text-transform: uppercase;
-    color: #2563eb;
+    color: #1c6e64;
     margin-top: 1.5rem;
     margin-bottom: 0.6rem;
   }
@@ -131,8 +110,8 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1px;
-    background: #bfdbfe;
-    border: 1px solid #bfdbfe;
+    background: #c9c0b2;
+    border: 1px solid #c9c0b2;
     border-radius: 6px;
     overflow: hidden;
     margin-bottom: 1.25rem;
@@ -143,7 +122,7 @@
   }
   .date-cell-lbl {
     font-size: 0.71rem;
-    color: #6b7280;
+    color: #5c6372;
     font-weight: 500;
     margin-bottom: 0.2rem;
     line-height: 1.3;
@@ -151,13 +130,13 @@
   .date-cell-val {
     font-size: 0.88rem;
     font-weight: 700;
-    color: #1e3a5f;
+    color: #0c1d2f;
     line-height: 1.2;
   }
-  .date-cell-val.urgent { color: #b91c1c; }
+  .date-cell-val.urgent { color: #9c3d27; }
   .date-cell-note {
     font-size: 0.67rem;
-    color: #9ca3af;
+    color: #5c6372;
     margin-top: 0.15rem;
     line-height: 1.35;
   }
@@ -171,7 +150,7 @@
   }
   .accom-card {
     background: #fff;
-    border: 1px solid #bfdbfe;
+    border: 1px solid #c9c0b2;
     border-radius: 6px;
     padding: 0.9rem 1rem;
   }
@@ -179,21 +158,21 @@
   .accom-title {
     font-size: 0.78rem;
     font-weight: 700;
-    color: #111827;
+    color: #0c1d2f;
     margin-bottom: 0.3rem;
     font-family: 'DM Sans', sans-serif;
   }
   .accom-card p {
     font-size: 0.77rem !important;
-    color: #6b7280 !important;
+    color: #5c6372 !important;
     line-height: 1.5 !important;
     margin-bottom: 0 !important;
   }
 
   /* ── Hotline ── */
   .hotline {
-    background: #fef2f2;
-    border: 1px solid #fecaca;
+    background: #fbeee9;
+    border: 1px solid #e9b8aa;
     border-radius: 6px;
     padding: 0.85rem 1rem;
     display: flex;
@@ -204,21 +183,21 @@
   .hotline strong {
     display: block;
     font-size: 0.8rem;
-    color: #b91c1c;
+    color: #9c3d27;
     margin-bottom: 0.15rem;
   }
   .hotline p {
     font-size: 0.78rem !important;
-    color: #6b7280 !important;
+    color: #5c6372 !important;
     margin: 0 !important;
     line-height: 1.5 !important;
   }
-  .hotline a { color: #b91c1c; }
+  .hotline a { color: #9c3d27; }
 
   .fl-note {
     font-size: 0.74rem !important;
-    color: #6b7280 !important;
-    border-top: 1px solid #bfdbfe;
+    color: #5c6372 !important;
+    border-top: 1px solid #c9c0b2;
     padding-top: 0.75rem;
     margin-top: 0.25rem !important;
     line-height: 1.6 !important;
@@ -229,27 +208,27 @@
     list-style: none;
     padding: 0;
     margin: 0.75rem 0 1.5rem;
-    border-top: 1px solid #e5e7eb;
+    border-top: 1px solid #c9c0b2;
   }
   .action-list li {
     display: grid;
     grid-template-columns: 28px 1fr;
     gap: 0.75rem;
     padding: 1rem 0;
-    border-bottom: 1px solid #f3f4f6;
+    border-bottom: 1px solid #f1ece4;
     font-size: 1rem;
-    color: #374151;
+    color: #3e4452;
     line-height: 1.75;
   }
   .action-num {
     font-size: 0.7rem;
     font-weight: 700;
-    color: #2563eb;
+    color: #1c6e64;
     padding-top: 0.25rem;
     font-family: 'DM Sans', sans-serif;
   }
   .action-text strong {
-    color: #111827;
+    color: #0c1d2f;
     font-weight: 600;
     display: block;
     margin-bottom: 0.1rem;
@@ -266,37 +245,34 @@
 
 <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<nav class="site-nav" role="navigation" aria-label="Main">
-  <div class="nav-inner">
-    <a href="/" class="nav-brand nav-brand--logo" aria-label="Vijay Vasudevan — Home">
-      <img src="/vv-logo-white.svg" alt="" class="nav-brand-logo" width="52" height="30">
-      <span class="nav-brand-text">
-        <span class="nav-brand-name">Vijay Vasudevan</span>
-        <span class="nav-brand-sub">Public Health &amp; Data Science</span>
-      </span>
+<header class="site-header">
+  <div class="wrap site-header-inner">
+    <a href="/" class="brand">
+      <span class="brand-name">Vijay Vasudevan</span>
+      <span class="brand-sub">Ph.D., M.P.H. · Public health &amp; disability data</span>
     </a>
-    <button class="nav-toggle" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-menu">
+      <svg class="icon-open" aria-hidden="true" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg>
+      <svg class="icon-close" aria-hidden="true" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11"/></svg>
+      <span class="menu-label">Menu</span>
     </button>
-    <div class="nav-menu">
-      <a href="/">Home</a>
+    <nav id="site-menu" class="site-nav" aria-label="Main">
       <a href="../about.html">About</a>
       <a href="../research.html">Research</a>
-      <a href="../blog.html" class="active">Blog</a>
+      <a href="../blog.html" aria-current="page">Field Notes</a>
+      <a href="../videos.html">Who Counts</a>
       <a href="../speaking.html">Speaking</a>
-      <a href="../videos.html">Videos</a>
-      <a href="../grants.html">Grants</a>
-      <a href="../leadership.html">Leadership</a>
-      <a href="../contact.html" class="nav-cta-link">Get in Touch →</a>
-    </div>
+      <a href="../contact.html" class="nav-cta">Start a conversation</a>
+    </nav>
   </div>
-</nav>
+</header>
 
 <main id="main-content">
 
 <!-- POST HEADER -->
 <header class="post-header">
   <div class="container">
+    <a href="../blog.html" class="post-back">&larr; All Field Notes</a>
     <div class="post-meta-top">
       <span class="post-tag">Voting</span>
       <span class="post-tag">Disability</span>
@@ -565,9 +541,9 @@
   </div>
 
   <!-- Sources -->
-  <div style="margin-top:2rem; padding-top:1.5rem; border-top:1px solid #e5e7eb;">
-    <p style="font-size:0.68rem; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:#9ca3af; margin-bottom:0.75rem; font-family:'DM Sans',sans-serif;">Sources &amp; Further Reading</p>
-    <ol style="padding-left:1.1rem; font-size:0.8rem; color:#6b7280; line-height:1.85;">
+  <div style="margin-top:2rem; padding-top:1.5rem; border-top:1px solid #c9c0b2;">
+    <p style="font-size:0.68rem; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:#5c6372; margin-bottom:0.75rem; font-family:'DM Sans',sans-serif;">Sources &amp; Further Reading</p>
+    <ol style="padding-left:1.1rem; font-size:0.8rem; color:#5c6372; line-height:1.85;">
       <li>AAPD, <a href="https://www.aapd.com/american-association-of-people-with-disabilities-response-to-house-passage-of-the-save-america-act/" target="_blank">"Response to House Passage of the SAVE America Act,"</a> February 13, 2026.</li>
       <li>AAPD, <a href="https://www.aapd.com/attacks-on-vote-by-mail-voting-machines-threatens-disabled-voters/" target="_blank">"Attacks on Vote-By-Mail, Voting Machines Threaten Disabled Voters,"</a> August 2025.</li>
       <li>NCAV, <a href="https://ncavote.org/resource/nosaveact/" target="_blank">"Disability Rights Groups Warn Congress: SAVE Act Bills Would Block Millions from Voting."</a></li>
@@ -593,9 +569,6 @@
   </div>
 </div>
 
-</main>
-
-<!-- CTA -->
 <section class="cta-banner">
   <div class="container fade-in">
     <h2>Want to Continue This Conversation?</h2>
@@ -604,30 +577,34 @@
   </div>
 </section>
 
-<!-- FOOTER -->
+</main>
+
 <footer class="site-footer">
-  <div class="container">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <img src="/vv-logo-white.svg" alt="" class="footer-logo" width="42" height="24" loading="lazy">
-        <span class="footer-copy">&copy; 2026 Vijay Vasudevan, Ph.D., M.P.H.</span>
-      </div>
-      <div class="footer-links">
+  <div class="wrap">
+    <div class="footer-top">
+      <nav class="footer-links" aria-label="Footer">
         <a href="../about.html">About</a>
         <a href="../research.html">Research</a>
-        <a href="../blog.html">Blog</a>
+        <a href="../blog.html">Field Notes</a>
+        <a href="../videos.html">Who Counts</a>
         <a href="../speaking.html">Speaking</a>
-        <a href="../videos.html">Videos</a>
         <a href="../grants.html">Grants</a>
         <a href="../leadership.html">Leadership</a>
         <a href="../contact.html">Contact</a>
-        <a href="https://www.linkedin.com/in/vijay-vasudevan-phd/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+      <div class="footer-links" role="group" aria-label="Elsewhere">
+        <a href="https://www.linkedin.com/in/vijay-vasudevan-phd/" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://bsky.app/profile/vijayvasudevan.bsky.social" target="_blank" rel="noopener">Bluesky<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://www.youtube.com/@Dr.VijayVasudevan" target="_blank" rel="noopener">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a>
       </div>
+    </div>
+    <div class="footer-bottom">
+      <p><strong>Colophon.</strong> Text and colours meet WCAG AA contrast. Each Field Note lists its sources. Set in Newsreader and DM Sans.</p>
+      <p>&copy; 2026 Vijay Vasudevan, Ph.D., M.P.H.</p>
     </div>
   </div>
 </footer>
 
 <script src="../main.js"></script>
-
 </body>
 </html>

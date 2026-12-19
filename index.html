@@ -3,68 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vijay Vasudevan, Ph.D., M.P.H. | Public Health &amp; Autism Data Science</title>
+<meta name="description" content="Public health researcher and data scientist specializing in autism research, disability epidemiology, and health equity. Director of Data Science &amp; Evaluation at Autism Speaks.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>Vijay Vasudevan, Ph.D., M.P.H. | Public Health & Autism Data Science</title>
-<meta name="description" content="Public health researcher and data scientist specializing in autism research, disability epidemiology, and health equity. Director of Data Science & Evaluation at Autism Speaks.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
-<style>
-.latest-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(1.75rem, 4vw, 3rem);
-  align-items: start;
-}
-.latest-heading {
-  font-family: var(--font-display);
-  font-size: 1.2rem; font-weight: 600;
-  color: var(--text-primary);
-  margin-bottom: 0.9rem;
-}
-.latest-heading span { font-weight: 400; font-style: italic; color: var(--text-muted); }
-.latest-video {
-  position: relative; aspect-ratio: 16 / 9;
-  background: var(--navy);
-  border-radius: var(--radius-md); overflow: hidden;
-  box-shadow: var(--shadow-md);
-}
-.latest-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.latest-blurb { font-size: 0.9rem; color: var(--text-muted); margin-top: 0.9rem; }
-.latest-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-top: 1rem; }
-.latest-more { font-size: 0.85rem; font-weight: 600; color: var(--teal-text); }
-.latest-more:hover { color: var(--teal-dark); }
-.yt-sub-btn {
-  display: inline-flex; align-items: center; gap: 0.45rem;
-  padding: 0.6rem 1.25rem; border-radius: 6px;
-  font-family: var(--font-body); font-size: 0.85rem; font-weight: 600;
-  background: #cc0000; color: white;
-  transition: background 0.2s;
-}
-.yt-sub-btn:hover { background: #a30000; }
-.bsky-feed-wrap { max-width: 560px; }
-.bsky-follow-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.6rem 1.25rem;
-  border-radius: 6px;
-  font-family: var(--font-body);
-  font-size: 0.85rem;
-  font-weight: 600;
-  background: #0085ff;
-  color: white;
-  transition: background 0.2s;
-}
-.bsky-follow-btn:hover { background: #006dd6; }
-@media (max-width: 768px) {
-  .latest-grid { grid-template-columns: 1fr; }
-}
-</style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SJX97K22GY"></script>
 <script>
@@ -75,201 +22,267 @@
 </script>
 </head>
 <body>
-
 <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<!-- ═══ NAV ═══ -->
-<nav class="site-nav" role="navigation" aria-label="Main">
-  <div class="nav-inner">
-    <a href="/" class="nav-brand nav-brand--logo" aria-label="Vijay Vasudevan — Home">
-      <img src="/vv-logo-white.svg" alt="" class="nav-brand-logo" width="52" height="30">
-      <span class="nav-brand-text">
-        <span class="nav-brand-name">Vijay Vasudevan</span>
-        <span class="nav-brand-sub">Public Health &amp; Data Science</span>
-      </span>
+<header class="site-header">
+  <div class="wrap site-header-inner">
+    <a href="/" class="brand">
+      <span class="brand-name">Vijay Vasudevan</span>
+      <span class="brand-sub">Ph.D., M.P.H. · Public health &amp; disability data</span>
     </a>
-    <button class="nav-toggle" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-menu">
+      <svg class="icon-open" aria-hidden="true" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg>
+      <svg class="icon-close" aria-hidden="true" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11"/></svg>
+      <span class="menu-label">Menu</span>
     </button>
-    <div class="nav-menu">
-      <a href="/" class="active">Home</a>
+    <nav id="site-menu" class="site-nav" aria-label="Main">
       <a href="about.html">About</a>
       <a href="research.html">Research</a>
-      <a href="blog.html">Blog</a>
-        <a href="speaking.html">Speaking</a>
-        <a href="videos.html">Videos</a>
-      <a href="grants.html">Grants</a>
-      <a href="leadership.html">Leadership</a>
-      <a href="contact.html" class="nav-cta-link">Get in Touch →</a>
-    </div>
-  </div>
-</nav>
-
-<main id="main-content">
-<!-- ═══ HERO ═══ -->
-<header class="hero">
-  <div class="container">
-    <div class="hero-grid">
-      <div class="hero-photo-col">
-        <img src="151207_Vasudevan_Vijay_05.jpg" alt="Vijay Vasudevan, Ph.D., M.P.H." class="hero-photo" width="310" height="383">
-        <span class="hero-photo-badge">Director · Researcher · Educator</span>
-      </div>
-      <div class="hero-content">
-        <span class="hero-eyebrow">Vijay Vasudevan, Ph.D., M.P.H.</span>
-        <h1>Turning Data Into Impact for Autism &amp; Disability Health</h1>
-        <p class="hero-desc">
-          I build evidence-based programs and lead data science initiatives that improve health outcomes for autistic individuals and people with disabilities&mdash;bridging research, policy, and practice.
-        </p>
-        <p class="hero-personal">
-          Committed to health equity and creating measurable change through rigorous public health science and community-centered evaluation.
-        </p>
-        <div class="hero-credentials">
-          <span class="cred-pill"><span class="cred-pill-icon">🏛️</span> Director, Data Science &amp; Evaluation · Autism Speaks</span>
-          <span class="cred-pill"><span class="cred-pill-icon">🎓</span> Adjunct Professor · Drexel University</span>
-          <span class="cred-pill"><span class="cred-pill-icon">📊</span> Past-Chair, Disability Section · APHA</span>
-        </div>
-        <div class="hero-actions">
-          <a href="contact.html" class="btn btn-primary">Work With Me</a>
-          <a href="about.html" class="btn btn-outline">Read My Story</a>
-        </div>
-      </div>
-    </div>
+      <a href="blog.html">Field Notes</a>
+      <a href="videos.html">Who Counts</a>
+      <a href="speaking.html">Speaking</a>
+      <a href="contact.html" class="nav-cta">Start a conversation</a>
+    </nav>
   </div>
 </header>
 
-<!-- ═══ ABOUT PREVIEW ═══ -->
-<section class="section section--white">
-  <div class="container">
-    <div class="about-preview-grid fade-in" style="display:block;max-width:720px;">
-      <div class="about-text">
-        <div class="section-label">About</div>
-        <h2 class="section-title">Research That Centers People</h2>
-        <div class="section-subtitle">Disability epidemiology · Health equity · Data science</div>
-        <p>I am a public health researcher specializing in disability studies, autism epidemiology, health equity, and data science applications in population health. My work integrates administrative data, survey data, and policy evaluation to improve health outcomes for autistic individuals and people with disabilities.</p>
-        <p>As Director of Data Science &amp; Evaluation at Autism Speaks, I lead national data initiatives including the <em>Autism by the Numbers</em> project and the <em>Autism FIT</em> health promotion program. At Drexel University, I teach and mentor the next generation of public health professionals.</p>
-        <a href="about.html" class="btn btn-outline-dark" style="margin-top:0.5rem;">Read More →</a>
+<main id="main-content">
+<div class="on-dark band-top">
+<section class="wrap hero">
+  <div class="hero-main">
+    <p class="eyebrow">The question behind all my work</p>
+    <h1 class="display">Who gets <em>counted</em> decides who gets served.</h1>
+    <p class="lede">I help foundations, agencies and nonprofits find out who their data is missing — and build programs, evaluations and grants that count autistic and disabled people properly.</p>
+    <div class="actions">
+      <a href="contact.html" class="btn">Bring me your question</a>
+      <a href="research.html" class="link-strong">See my research and results</a>
+    </div>
+  </div>
+  <figure class="figure-dots">
+    <div class="dot-grid" aria-hidden="true">
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span class="is-counted"></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <figcaption><strong>Fig. 1</strong> — About 1 in 4 autistic 8-year-olds (26.7%, filled gold dots) meet the criteria for profound autism. This work is also about the other 3 in 4 (outlined dots). Source: Hughes et al., CDC, 2023. From the Field Note <a href="blog/the-other-75-percent.html">“The Other 75%.”</a></figcaption>
+  </figure>
+</section>
+
+<div class="cred-band">
+  <ul class="wrap">
+    <li><strong>Director, Data Science &amp; Evaluation</strong> · Autism Speaks</li>
+    <li><strong>Adjunct Professor</strong> · Drexel University</li>
+    <li><strong>Past-Chair, Disability Section</strong> · APHA</li>
+  </ul>
+</div>
+</div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h2">Questions I get hired to answer</h2>
+      <p>The kinds of questions I help answer, and what I did the last time someone asked.</p>
+    </div>
+
+    <div class="qa-row">
+      <p class="qa-q">“How many people are we really talking about — and who isn’t in the numbers?”</p>
+      <div><p class="kicker">Epidemiology</p><p>Prevalence, trends and disparities from large administrative and survey datasets, told as a story decision-makers act on.</p></div>
+      <div class="qa-last"><p class="kicker kicker--gold">Last time</p><p>Quantified food insecurity in autistic households during COVID-19 using Household Pulse and NSCH data. Published in <em>Disability and Health Journal</em> and <em>Autism</em>, informing Autism Speaks’ policy recommendations.</p></div>
+    </div>
+
+    <div class="qa-row">
+      <p class="qa-q">“Is our program actually working?”</p>
+      <div><p class="kicker">Program evaluation</p><p>Evaluation frameworks, outcome measures and findings your stakeholders can act on, built in from the start or added to a program already running.</p></div>
+      <div class="qa-last"><p class="kicker kicker--gold">Last time</p><p>Designed the evaluation framework for Autism FIT, a health promotion program adapted for autistic people, from logic model through data collection to outcome reporting ($75K, Autism Speaks).</p></div>
+    </div>
+
+    <div class="qa-row">
+      <p class="qa-q">“We’re sitting on data. What do we do with it?”</p>
+      <div><p class="kicker">Data science &amp; analytics</p><p>The pipeline, the analysis and results translated into something your team and funders can use.</p></div>
+      <div class="qa-last"><p class="kicker kicker--gold">Last time</p><p>Built Autism by the Numbers for Autism Speaks, a national resource bringing together prevalence, service and outcome data for researchers, advocates and policymakers ($450K).</p></div>
+    </div>
+
+    <div class="qa-row">
+      <p class="qa-q">“Can this idea get funded?”</p>
+      <div><p class="kicker">Grant development</p><p>Proposals for CDC, NIH-affiliated centers, NIDILRR and private foundations, from someone who knows what reviewers look for.</p></div>
+      <div class="qa-last"><p class="kicker kicker--gold">Last time</p><p>Secured CDC funding ($50K) for COVID-19 vaccine outreach to the autistic community in Florida. Led or contributed to proposals totaling over $2M.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section on-dark">
+  <div class="wrap split">
+    <div class="split-side">
+      <p class="eyebrow">Field Notes</p>
+      <h2 class="h2">What I’m reading, and what I think it means.</h2>
+      <p style="margin-top:20px" class="muted">Policy and research, read closely from a disability data perspective.</p>
+      <a href="blog.html" class="link-strong">All Field Notes</a>
+    </div>
+    <div class="split-main">
+      <h3 class="visually-hidden">Latest Field Notes</h3>
+      <ol class="note-list" id="latest-notes">
+        <li><a href="blog/iacc-strategic-plan-2026.html">The IACC’s New Autism Plan Asks the Right Questions</a><span class="note-meta">October 18, 2026</span></li>
+        <li><a href="blog/vaccines-autism-wrong-question.html">The Vaccine Executive Order Asks the Wrong Question</a><span class="note-meta">August 11, 2026</span></li>
+        <li><a href="blog/care-coordination-employment.html">When the System Doesn’t Help, Parents Pay the Price</a><span class="note-meta">May 27, 2026</span></li>
+        <li><a href="blog/ai-inclusive-design.html">AI Is Already Making Decisions About Disabled People. They’re Not in the Room.</a><span class="note-meta">April 23, 2026</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="who-counts">
+  <div class="wrap split" style="align-items:center">
+    <div class="split-side">
+      <p class="eyebrow">Video series</p>
+      <h2 class="h2">Who Counts</h2>
+      <p style="margin-top:18px;font-size:18px">Autism and disability research in plain language: one peer-reviewed study per episode, and who it counted.</p>
+      <div class="actions" style="margin-top:20px">
+        <a href="videos.html" class="link-strong link-strong--teal">All episodes</a>
+        <a href="https://www.youtube.com/@Dr.VijayVasudevan?sub_confirmation=1" class="link-strong link-strong--teal" target="_blank" rel="noopener">Subscribe on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://bsky.app/profile/vijayvasudevan.bsky.social" class="link-strong link-strong--teal" target="_blank" rel="noopener">Follow on Bluesky<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+    </div>
+    <div class="split-main">
+      <div class="video-frame">
+        <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUsWKaLsFpf4r7QC-IQlfiRw"
+                title="Who Counts: latest episodes from Dr. Vijay Vasudevan’s YouTube channel"
+                loading="lazy"
+                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══ SERVICES ═══ -->
-<section class="section section--navy">
-  <div class="container fade-in">
-    <div class="section-label">How I Can Help</div>
-    <h2 class="section-title">Experience &amp; Services</h2>
-    <div class="section-subtitle">You have a question, a program, or a proposal that needs rigorous public health expertise. Here's how I can help.</div>
-
-    <div class="services-grid">
-      <div class="card card--dark" style="padding:1.75rem">
-        <div class="service-num">01</div>
-        <h3>Epidemiological Consulting</h3>
-        <p>You need to understand what's happening in a population — prevalence, trends, disparities — and turn that into a story that moves decision-makers. I work with large-scale administrative and survey datasets to answer those questions.</p>
-        <p style="font-size:0.8rem;color:var(--teal-light);margin-top:0.75rem;border-top:1px solid rgba(255,255,255,0.08);padding-top:0.75rem;"><strong>Example:</strong> Analyzed national Household Pulse Survey and NSCH data to quantify food insecurity in autistic households during COVID-19 — findings published in <em>Disability and Health Journal</em> and <em>Autism</em>, informing Autism Speaks' policy recommendations.</p>
-      </div>
-      <div class="card card--dark" style="padding:1.75rem">
-        <div class="service-num">02</div>
-        <h3>Program Evaluation</h3>
-        <p>You've built a program and need to know if it's working — or you're designing one and want to build evaluation in from the start. I design evaluation frameworks, select outcome measures, and deliver findings your stakeholders can act on.</p>
-        <p style="font-size:0.8rem;color:var(--teal-light);margin-top:0.75rem;border-top:1px solid rgba(255,255,255,0.08);padding-top:0.75rem;"><strong>Example:</strong> Designed the evaluation framework for Autism FIT, a health promotion program adapted for autistic individuals — from logic model through data collection protocols to outcome reporting ($75K, Autism Speaks).</p>
-      </div>
-      <div class="card card--dark" style="padding:1.75rem">
-        <div class="service-num">03</div>
-        <h3>Data Science &amp; Analytics</h3>
-        <p>You're sitting on data that could drive better decisions, but you need someone who can build the pipeline, run the analysis, and translate the results into something your team and funders can use.</p>
-        <p style="font-size:0.8rem;color:var(--teal-light);margin-top:0.75rem;border-top:1px solid rgba(255,255,255,0.08);padding-top:0.75rem;"><strong>Example:</strong> Built the Autism by the Numbers platform for Autism Speaks — a national data initiative that synthesizes prevalence, service, and outcome data into an accessible resource used by researchers, advocates, and policymakers ($450K).</p>
-      </div>
-      <div class="card card--dark" style="padding:1.75rem">
-        <div class="service-num">04</div>
-        <h3>Grant Development</h3>
-        <p>You have a research idea but need help turning it into a competitive proposal. I've written and reviewed grants for CDC, NIH-affiliated centers, NIDILRR, and private foundations — and I know what reviewers look for.</p>
-        <p style="font-size:0.8rem;color:var(--teal-light);margin-top:0.75rem;border-top:1px solid rgba(255,255,255,0.08);padding-top:0.75rem;"><strong>Example:</strong> Secured CDC funding ($50K) to build COVID-19 vaccine outreach for the autistic community in Florida, and have led or contributed to proposals totaling over $2M to foundations including Robert Wood Johnson, William T. Grant, and Edwards Lifesciences.</p>
-      </div>
-    </div>
-
-    <div class="services-actions">
-      <a href="contact.html" class="btn btn-primary">Schedule a Consultation</a>
-      <a href="https://www.linkedin.com/in/vijay-vasudevan-phd/" class="btn btn-outline" target="_blank" rel="noopener" aria-label="Connect on LinkedIn (opens in new window)">Connect on LinkedIn</a>
-    </div>
+<section class="section on-dark">
+  <div class="wrap cta-center">
+    <h2>Got a question about who’s being counted?</h2>
+    <p>Whether you need epidemiological analysis, program evaluation, data science support or grant development, let’s talk about how I can help advance your mission.</p>
+    <a href="contact.html" class="btn btn--light">Start a conversation</a>
   </div>
 </section>
-
-<!-- ═══ LATEST: YOUTUBE + BLUESKY ═══ -->
-<section class="section section--cream">
-  <div class="container fade-in">
-    <div class="section-label">Latest Updates</div>
-    <h2 class="section-title">From the Field</h2>
-    <div class="section-subtitle">New episodes of my video series and real-time commentary on autism data science and disability health policy</div>
-
-    <div class="latest-grid">
-      <!-- YouTube: this player always opens on the newest upload, so it updates itself -->
-      <div class="latest-col">
-        <h3 class="latest-heading">Who Counts <span>on YouTube</span></h3>
-        <div class="latest-video">
-          <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUsWKaLsFpf4r7QC-IQlfiRw"
-                  title="Who Counts: latest episodes from Dr. Vijay Vasudevan's YouTube channel"
-                  loading="lazy"
-                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerpolicy="strict-origin-when-cross-origin"
-                  allowfullscreen></iframe>
-        </div>
-        <p class="latest-blurb">Autism and disability research in plain language: one peer-reviewed study per episode, and who it counted.</p>
-        <div class="latest-actions">
-          <a href="https://www.youtube.com/@Dr.VijayVasudevan?sub_confirmation=1" target="_blank" rel="noopener" class="yt-sub-btn" aria-label="Subscribe to Who Counts on YouTube (opens in new window)">
-            <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="white" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
-            Subscribe
-          </a>
-          <a href="videos.html" class="latest-more">All episodes →</a>
-        </div>
-      </div>
-
-      <!-- Bluesky -->
-      <div class="latest-col">
-        <h3 class="latest-heading">Quick takes <span>on Bluesky</span></h3>
-        <div class="bsky-feed-wrap">
-          <bsky-embed username="vijayvasudevan.bsky.social" mode="light" limit="1"></bsky-embed>
-        </div>
-        <div class="latest-actions">
-          <a href="https://bsky.app/profile/vijayvasudevan.bsky.social" target="_blank" rel="noopener" class="bsky-follow-btn" aria-label="Follow Vijay Vasudevan on Bluesky (opens in new window)">
-            <svg viewBox="0 0 568 501" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="18" height="18"><path fill="white" d="M123.121 33.664C188.241 82.553 258.281 181.68 284 234.873c25.719-53.192 95.759-152.32 160.879-201.21C491.866-1.611 568-28.906 568 49.845c0 17.746-10.155 149.16-16.111 170.52-20.703 74.396-96.144 93.371-163.9 81.86 117.255 19.963 147.063 85.975 82.573 151.981C393.165 527.652 321.667 463.256 291.582 413.9c-5.09-8.327-7.477-12.2-7.582-8.845-.105-3.356-2.492.518-7.582 8.845-30.085 49.357-101.583 113.753-179.08 40.286-64.49-65.006-34.682-132.018 82.573-151.981-67.756 11.511-143.197-7.464-163.9-81.86C10.155 198.005 0 67.591 0 49.845 0-28.906 76.135-1.612 123.121 33.664Z"/></svg>
-            Follow @vijayvasudevan
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ CTA BANNER ═══ -->
-<section class="cta-banner">
-  <div class="container fade-in">
-    <h2>Ready to Work Together?</h2>
-    <p>Whether you need epidemiological analysis, program evaluation, data science support, or grant development&mdash;let's talk about how I can help advance your mission.</p>
-    <a href="contact.html" class="btn btn-primary">Get in Touch →</a>
-  </div>
-</section>
-
 </main>
 
-<!-- ═══ FOOTER ═══ -->
 <footer class="site-footer">
-  <div class="container">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <img src="/vv-logo-white.svg" alt="" class="footer-logo" width="42" height="24" loading="lazy">
-        <span class="footer-copy">&copy; 2026 Vijay Vasudevan, Ph.D., M.P.H.</span>
-      </div>
-      <div class="footer-links">
+  <div class="wrap">
+    <div class="footer-top">
+      <nav class="footer-links" aria-label="Footer">
         <a href="about.html">About</a>
         <a href="research.html">Research</a>
-      <a href="blog.html">Blog</a>
+        <a href="blog.html">Field Notes</a>
+        <a href="videos.html">Who Counts</a>
         <a href="speaking.html">Speaking</a>
-        <a href="videos.html">Videos</a>
-      <a href="grants.html">Grants</a>
+        <a href="grants.html">Grants</a>
         <a href="leadership.html">Leadership</a>
         <a href="contact.html">Contact</a>
-        <a href="https://www.linkedin.com/in/vijay-vasudevan-phd/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+      <div class="footer-links" role="group" aria-label="Elsewhere">
+        <a href="https://www.linkedin.com/in/vijay-vasudevan-phd/" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://bsky.app/profile/vijayvasudevan.bsky.social" target="_blank" rel="noopener">Bluesky<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://www.youtube.com/@Dr.VijayVasudevan" target="_blank" rel="noopener">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a>
       </div>
+    </div>
+    <div class="footer-bottom">
+      <p><strong>Colophon.</strong> Text and colours meet WCAG AA contrast. Each Field Note lists its sources. Set in Newsreader and DM Sans.</p>
+      <p>&copy; 2026 Vijay Vasudevan, Ph.D., M.P.H.</p>
     </div>
   </div>
 </footer>
