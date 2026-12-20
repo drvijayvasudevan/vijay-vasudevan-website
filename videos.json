@@ -1,0 +1,47 @@
+{
+  "_note": "Who Counts episode list. update_videos.py adds new YouTube uploads here automatically (one GitHub workflow run a day). You can edit a title or summary by hand; your edits are kept. Shorts are skipped.",
+  "episodes": [
+    {
+      "number": 1,
+      "id": "q5xCGMV1Kr4",
+      "date": "2026-10",
+      "title": "What the CDC’s “1 in 31” Autism Number Really Means",
+      "summary": "“1 in 31 children in the United States has autism.” That’s how the April 2025 CDC report was widely repeated. It isn’t quite what the report says."
+    },
+    {
+      "number": 2,
+      "id": "POS32fyISUQ",
+      "date": "2026-10",
+      "title": "Autistic People Don’t Die at 36. What the New 64.9 Actually Means",
+      "summary": "You’ve heard that autistic people die at 36. That number is real, it was peer-reviewed, and it was never a life expectancy. A new study from the same senior author has now built the life table the field never had: 64.9 years, from more than 2 million Medicaid beneficiaries with autism and 18,268 deaths, 2000–2020."
+    },
+    {
+      "number": 3,
+      "id": "GqG6LJuvhF4",
+      "date": "2026-10-30",
+      "title": "26.7%: What “Profound Autism” Actually Counted",
+      "summary": "“More than one in four autistic children have profound autism” is one of the most-repeated autism statistics of the last few years. This episode reads the paper behind it."
+    },
+    {
+      "number": 4,
+      "id": "aL3wkKfGDFY",
+      "date": "2026-11-13",
+      "title": "Why School-Identified Autistic Kids Are Diagnosed Over a Year Later",
+      "summary": "The median age of autism identification is about four. But that number blends very different routes into the system."
+    },
+    {
+      "number": 5,
+      "id": "4Ut_6La78FU",
+      "date": "2026-11-30",
+      "title": "39% of Autistic Teens Have Anxiety? What a CDC Study Actually Counted",
+      "summary": "Among autistic 16-year-olds, 39% have anxiety. That number comes from a CDC-led study in Pediatrics (2024). But it’s an average of five places that don’t agree: 54% in northern Utah and 13% in metro Atlanta."
+    },
+    {
+      "number": 6,
+      "id": "P0fNL7jrwf4",
+      "date": "2026-12-11",
+      "title": "72.8% Said No to ABA: What This Autism Survey Actually Measured",
+      "summary": "72.8% of autistic adults said no to ABA. That number gets quoted a lot. Here’s what it actually measured."
+    }
+  ]
+}
